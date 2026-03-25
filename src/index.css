@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+
+@theme {
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+}
+
+body {
+  font-family: var(--font-urdu);
+  direction: rtl;
+  background-color: #fdfbf7;
+  background-image: url("https://www.transparenttextures.com/patterns/arabesque.png");
+}
+
+.islamic-pattern {
+  background-image: url("https://www.transparenttextures.com/patterns/islamic-art.png");
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Custom scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5a059;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a38446;
+}
